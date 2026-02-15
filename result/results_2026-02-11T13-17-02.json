@@ -1,0 +1,142 @@
+{
+    "run_id": "2026-02-11T13-17-02",
+    "timestamp": "2026-02-11T13:17:02.989161",
+    "config": {
+        "measurements_count": 10,
+        "total_duration_seconds": null,
+        "sampling_frequency_hz": 2
+    },
+    "results": {
+        "greenlee": [
+            {
+                "timestamp": 1770808617.847417,
+                "value": null
+            },
+            {
+                "timestamp": 1770808618.3564255,
+                "value": null
+            },
+            {
+                "timestamp": 1770808618.87337,
+                "value": null
+            },
+            {
+                "timestamp": 1770808619.3881934,
+                "value": null
+            },
+            {
+                "timestamp": 1770808619.9025955,
+                "value": null
+            },
+            {
+                "timestamp": 1770808620.4181123,
+                "value": null
+            },
+            {
+                "timestamp": 1770808620.9351733,
+                "value": null
+            },
+            {
+                "timestamp": 1770808621.4469025,
+                "value": null
+            },
+            {
+                "timestamp": 1770808621.9614868,
+                "value": null
+            },
+            {
+                "timestamp": 1770808622.473071,
+                "value": null
+            }
+        ],
+        "entes": [
+            {
+                "timestamp": 1770808617.847417,
+                "value": null
+            },
+            {
+                "timestamp": 1770808618.3564255,
+                "value": null
+            },
+            {
+                "timestamp": 1770808618.87337,
+                "value": null
+            },
+            {
+                "timestamp": 1770808619.3881934,
+                "value": null
+            },
+            {
+                "timestamp": 1770808619.9025955,
+                "value": null
+            },
+            {
+                "timestamp": 1770808620.4181123,
+                "value": null
+            },
+            {
+                "timestamp": 1770808620.9351733,
+                "value": null
+            },
+            {
+                "timestamp": 1770808621.4469025,
+                "value": null
+            },
+            {
+                "timestamp": 1770808621.9614868,
+                "value": null
+            },
+            {
+                "timestamp": 1770808622.473071,
+                "value": null
+            }
+        ],
+        "circutor": [
+            {
+                "timestamp": 1770808617.847417,
+                "value": null
+            },
+            {
+                "timestamp": 1770808618.3564255,
+                "value": null
+            },
+            {
+                "timestamp": 1770808618.87337,
+                "value": null
+            },
+            {
+                "timestamp": 1770808619.3881934,
+                "value": null
+            },
+            {
+                "timestamp": 1770808619.9025955,
+                "value": null
+            },
+            {
+                "timestamp": 1770808620.4181123,
+                "value": null
+            },
+            {
+                "timestamp": 1770808620.9351733,
+                "value": null
+            },
+            {
+                "timestamp": 1770808621.4469025,
+                "value": null
+            },
+            {
+                "timestamp": 1770808621.9614868,
+                "value": null
+            },
+            {
+                "timestamp": 1770808622.473071,
+                "value": null
+            }
+        ]
+    },
+    "statistics": {
+        "greenlee": null,
+        "entes": null,
+        "circutor": null
+    }
+}

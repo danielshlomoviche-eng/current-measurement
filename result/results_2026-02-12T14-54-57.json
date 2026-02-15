@@ -1,0 +1,77 @@
+{
+    "run_id": "2026-02-12T14-54-57",
+    "timestamp": "2026-02-12T14:54:57.040700",
+    "results": {
+        "greenleeammeter": [
+            {
+                "timestamp": 1770900892.0039456,
+                "value": null
+            },
+            {
+                "timestamp": 1770900893.0078206,
+                "value": null
+            },
+            {
+                "timestamp": 1770900894.0199447,
+                "value": null
+            },
+            {
+                "timestamp": 1770900895.024982,
+                "value": null
+            },
+            {
+                "timestamp": 1770900896.038942,
+                "value": null
+            }
+        ],
+        "entesammeter": [
+            {
+                "timestamp": 1770900892.0039456,
+                "value": null
+            },
+            {
+                "timestamp": 1770900893.0078206,
+                "value": null
+            },
+            {
+                "timestamp": 1770900894.0199447,
+                "value": null
+            },
+            {
+                "timestamp": 1770900895.024982,
+                "value": null
+            },
+            {
+                "timestamp": 1770900896.038942,
+                "value": null
+            }
+        ],
+        "circutorammeter": [
+            {
+                "timestamp": 1770900892.0039456,
+                "value": null
+            },
+            {
+                "timestamp": 1770900893.0078206,
+                "value": null
+            },
+            {
+                "timestamp": 1770900894.0199447,
+                "value": null
+            },
+            {
+                "timestamp": 1770900895.024982,
+                "value": null
+            },
+            {
+                "timestamp": 1770900896.038942,
+                "value": null
+            }
+        ]
+    },
+    "statistics": {
+        "greenleeammeter": null,
+        "entesammeter": null,
+        "circutorammeter": null
+    }
+}

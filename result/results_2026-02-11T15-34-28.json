@@ -1,0 +1,77 @@
+{
+    "run_id": "2026-02-11T15-34-28",
+    "timestamp": "2026-02-11T15:34:28.326873",
+    "results": {
+        "greenleeammeter": [
+            {
+                "timestamp": 1770816863.2762969,
+                "value": null
+            },
+            {
+                "timestamp": 1770816864.2773604,
+                "value": null
+            },
+            {
+                "timestamp": 1770816865.2929657,
+                "value": null
+            },
+            {
+                "timestamp": 1770816866.3076944,
+                "value": null
+            },
+            {
+                "timestamp": 1770816867.3149753,
+                "value": null
+            }
+        ],
+        "entesammeter": [
+            {
+                "timestamp": 1770816863.2762969,
+                "value": null
+            },
+            {
+                "timestamp": 1770816864.2773604,
+                "value": null
+            },
+            {
+                "timestamp": 1770816865.2929657,
+                "value": null
+            },
+            {
+                "timestamp": 1770816866.3076944,
+                "value": null
+            },
+            {
+                "timestamp": 1770816867.3149753,
+                "value": null
+            }
+        ],
+        "circutorammeter": [
+            {
+                "timestamp": 1770816863.2762969,
+                "value": null
+            },
+            {
+                "timestamp": 1770816864.2773604,
+                "value": null
+            },
+            {
+                "timestamp": 1770816865.2929657,
+                "value": null
+            },
+            {
+                "timestamp": 1770816866.3076944,
+                "value": null
+            },
+            {
+                "timestamp": 1770816867.3149753,
+                "value": null
+            }
+        ]
+    },
+    "statistics": {
+        "greenleeammeter": null,
+        "entesammeter": null,
+        "circutorammeter": null
+    }
+}
